@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Loodwiyk - Information Systems, Universitas Atma Jaya Yogyakarta">
+  <title>Loodwiyk</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05081A"/>
+      <stop offset="45%" stop-color="#0A0E27"/>
+      <stop offset="100%" stop-color="#140A2E"/>
+    </linearGradient>
+    <linearGradient id="nameGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#EAF9FF"/>
+      <stop offset="100%" stop-color="#FF2BD1"/>
+    </linearGradient>
+    <linearGradient id="hairline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#FF2BD1" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FF2BD1" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowCyan" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowMagenta" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#16224F" stroke-width="1"/>
+    </pattern>
+    <pattern id="fineGrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#0E1636" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#fineGrid)" opacity="0.6"/>
+  <rect width="1280" height="320" fill="url(#grid)" opacity="0.45"/>
+
+  <g opacity="0.55">
+    <circle cx="1090" cy="70" r="150" fill="none" stroke="#FF2BD1" stroke-width="1.2" opacity="0.5"/>
+    <circle cx="1090" cy="70" r="110" fill="none" stroke="#00F0FF" stroke-width="1" opacity="0.35"/>
+    <circle cx="1090" cy="70" r="70" fill="none" stroke="#B6FF00" stroke-width="1" opacity="0.25"/>
+    <circle cx="150" cy="270" r="120" fill="none" stroke="#00F0FF" stroke-width="1.2" opacity="0.35"/>
+    <circle cx="150" cy="270" r="80" fill="none" stroke="#FF2BD1" stroke-width="1" opacity="0.3"/>
+  </g>
+
+  <g fill="none" stroke="#00F0FF" stroke-width="2" opacity="0.85">
+    <path d="M 40 88 L 40 48 L 80 48"/>
+    <path d="M 1240 88 L 1240 48 L 1200 48"/>
+  </g>
+  <g fill="none" stroke="#FF2BD1" stroke-width="2" opacity="0.85">
+    <path d="M 40 232 L 40 272 L 80 272"/>
+    <path d="M 1240 232 L 1240 272 L 1200 272"/>
+  </g>
+
+  <rect x="0" y="286" width="1280" height="2" fill="url(#hairline)"/>
+  <rect x="0" y="34" width="1280" height="1" fill="url(#hairline)" opacity="0.7"/>
+
+  <g opacity="0.9">
+    <rect x="0" y="60" width="1280" height="14" fill="#00F0FF" opacity="0.05">
+      <animate attributeName="y" values="-20;340;340" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.25;0" dur="9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="640" y="150" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="12" fill="url(#nameGradient)" filter="url(#glowCyan)">LOODWIYK</text>
+
+  <text x="640" y="192" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="17" letter-spacing="7" fill="#9FB4D8">INFORMATION SYSTEMS STUDENT</text>
+
+  <text x="640" y="222" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="15" letter-spacing="3" fill="#6E7FA8">JEREMY BRIAN LOODWIYK TASIAM</text>
+
+  <text x="640" y="252" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="13" letter-spacing="4" fill="#B6FF00">UNIVERSITAS ATMA JAYA YOGYAKARTA</text>
+
+  <g font-family="'Courier New', Courier, monospace" font-size="12" letter-spacing="2">
+    <text x="56" y="66" fill="#B6FF00" opacity="0.95">
+      // SYSTEM.ONLINE
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="1224" y="66" text-anchor="end" fill="#00F0FF" opacity="0.9">BUILD 2026.12</text>
+    <text x="56" y="266" fill="#FF2BD1" opacity="0.9">&#9608; DEV.MODE</text>
+    <text x="1224" y="266" text-anchor="end" fill="#6E7FA8">[ PROFILE.SYS ]</text>
+  </g>
+
+  <g fill="none" stroke="#00F0FF" stroke-width="1.4" opacity="0.7">
+    <path d="M 250 300 L 1030 300" stroke-dasharray="6 10"/>
+  </g>
+  <circle cx="640" cy="300" r="3.5" fill="#FF2BD1" filter="url(#glowMagenta)">
+    <animate attributeName="r" values="2.5;4.5;2.5" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
