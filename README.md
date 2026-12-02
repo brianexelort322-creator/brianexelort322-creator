@@ -75,18 +75,28 @@ Aku mahasiswa **Sistem Informasi** di **Universitas Atma Jaya Yogyakarta** yang 
 
 ## `>` Contribution Grid
 
+<!--
+  Varian grafik 3D yang tersedia di folder profile-3d-contrib/:
+    profile-night-view.svg      -> latar gelap, bar langsung terlihat (dipakai sekarang)
+    profile-night-rainbow.svg   -> latar gelap, warna pelangi, bar tumbuh saat dimuat
+    profile-night-green.svg     -> latar gelap, aksen hijau
+    profile-gitblock.svg        -> gaya blok voxel, latar terang
+    profile-green-animate.svg   -> gaya GitHub klasik, beranimasi
+  Ganti nama file di bawah untuk mencoba varian lain.
+-->
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/brianexelort322-creator/brianexelort322-creator/main/profile-3d-contrib/profile-night-rainbow.svg" alt="grafik kontribusi 3D" width="100%" />
+  <img src="https://raw.githubusercontent.com/brianexelort322-creator/brianexelort322-creator/main/profile-3d-contrib/profile-night-view.svg" alt="grafik kontribusi 3D" width="100%" />
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brianexelort322-creator/brianexelort322-creator/output/github-snake-dark.svg" />
-    <img alt="ular memakan kotak kontribusi" src="https://raw.githubusercontent.com/brianexelort322-creator/brianexelort322-creator/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brianexelort322-creator/brianexelort322-creator/main/output/github-snake-dark.svg" />
+    <img alt="ular memakan kotak kontribusi" src="https://raw.githubusercontent.com/brianexelort322-creator/brianexelort322-creator/main/output/github-snake.svg" />
   </picture>
 </div>
 
-> Dua visual di atas dibuat otomatis oleh GitHub Actions dari grafik kontribusiku: heatmap 3D (diperbarui tiap hari) dan ular kontribusi. Tidak ada data yang diketik manual.
+> Dua visual di atas dibuat otomatis oleh GitHub Actions dari grafik kontribusiku: heatmap 3D isometrik (diperbarui tiap hari) dan ular kontribusi. Tidak ada data yang diketik manual.
 
 ## `>` Featured Projects
 
