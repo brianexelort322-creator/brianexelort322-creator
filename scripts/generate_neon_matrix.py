@@ -36,14 +36,14 @@ LEVEL_FALLBACK = {0: 0, 1: 1, 2: 3, 3: 6, 4: 10}
 MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN",
           "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 
-# \u2500\u2500 geometry \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+# ── geometry
 W, H = 1040, 320
 CELL, GAP = 11, 2
 STEP = CELL + GAP
 X0, Y0 = 68, 96
 GRID_BOTTOM = Y0 + 7 * STEP - GAP
 
-# \u2500\u2500 palette \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+# ── palette
 BG = "#05081A"
 INK = "#EAF8FF"
 MUTED = "#5F73A0"
@@ -152,7 +152,7 @@ def render(days: list[dict], login: str) -> str:
         f"{active} active days, longest streak {streak} days.</desc>"
     )
 
-    # \u2500\u2500 defs \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── defs
     add("<defs>")
     add('<linearGradient id="nm-frame" x1="0" y1="0" x2="1" y2="1">')
     add('<stop offset="0" stop-color="#00F0FF">')
@@ -179,7 +179,7 @@ def render(days: list[dict], login: str) -> str:
     add("</clipPath>")
     add("</defs>")
 
-    # \u2500\u2500 panel \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── panel
     add(f'<rect width="{W}" height="{H}" rx="18" fill="{BG}"/>')
     add(f'<rect width="{W}" height="{H}" rx="18" fill="url(#nm-dots)"/>')
     add(
@@ -199,7 +199,7 @@ def render(days: list[dict], login: str) -> str:
             f'fill="none" stroke="{color}" stroke-width="2" stroke-linecap="square" opacity="0.8"/>'
         )
 
-    # \u2500\u2500 header \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── header
     add(
         f'<text x="34" y="53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
         f'font-size="18" font-weight="700" letter-spacing="2.4" fill="{INK}">CONTRIBUTION '
@@ -224,7 +224,7 @@ def render(days: list[dict], login: str) -> str:
         f'font-size="9" letter-spacing="1.5" fill="{MUTED}">NEON PULSE \u00b7 LIVE</text>'
     )
 
-    # \u2500\u2500 month labels \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── month labels
     add(
         f'<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
         f'font-size="8.6" letter-spacing="0.7" fill="{MUTED}">'
@@ -237,7 +237,7 @@ def render(days: list[dict], login: str) -> str:
             add(f'<text x="{n(x)}" y="88">{MONTHS[day["date"].month - 1]}</text>')
     add("</g>")
 
-    # \u2500\u2500 day labels \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── day labels
     add(
         f'<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
         f'font-size="8.4" letter-spacing="0.6" fill="#4C5C82" text-anchor="end">'
@@ -246,7 +246,7 @@ def render(days: list[dict], login: str) -> str:
         add(f'<text x="{X0 - 9}" y="{n(Y0 + dow * STEP + CELL - 2)}">{label}</text>')
     add("</g>")
 
-    # \u2500\u2500 cells \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── cells
     add('<g clip-path="url(#nm-grid)">')
     for day in days:
         x = X0 + day["week"] * STEP
@@ -273,14 +273,14 @@ def render(days: list[dict], login: str) -> str:
             )
     add("</g>")
 
-    # \u2500\u2500 scan sweep \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── scan sweep
     add('<g clip-path="url(#nm-grid)">')
     add(f'<rect x="{X0 - 4}" y="-72" width="{n(grid_w + 8)}" height="72" fill="url(#nm-scan)">')
     add('<animateTransform attributeName="transform" type="translate" values="0 150;0 350" dur="6.5s" repeatCount="indefinite"/>')
     add("</rect>")
     add("</g>")
 
-    # \u2500\u2500 legend \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── legend
     add(
         f'<text x="34" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
         f'font-size="8.6" letter-spacing="1.4" fill="{MUTED}">LESS</text>'
@@ -301,7 +301,7 @@ def render(days: list[dict], login: str) -> str:
         f' \u00b7 CELL = 1 DAY</text>'
     )
 
-    # \u2500\u2500 stat cards \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+    # ── stat cards
     cards = (
         ("TOTAL CONTRIBUTIONS", str(total), CYAN, ""),
         ("ACTIVE DAYS", str(active), LIME, f' / {len(days)}'),
